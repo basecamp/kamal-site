@@ -113,6 +113,10 @@
       url: /docs/hooks/pre-app-boot/
     - title: "post-app-boot"
       url: /docs/hooks/post-app-boot/
+    - title: "pre-app-remove"
+      url: /docs/hooks/pre-app-remove/
+    - title: "post-app-remove"
+      url: /docs/hooks/post-app-remove/
     - title: "pre-proxy-reboot"
       url: /docs/hooks/pre-proxy-reboot/
     - title: "post-proxy-reboot"
