@@ -229,7 +229,8 @@ A value of `0` disables a timeout.
                                    # (defaults to Docker Hub)
     repository: myrepo/kamal-proxy # Container repository for the kamal-proxy image
                                    # (defaults to `basecamp/kamal-proxy`)
-    version: v0.8.0                # Version tag of the kamal-proxy image to use
+    version: v0.10.5               # Version tag of the kamal-proxy image to use
+                                   # (defaults to the minimum version Kamal supports)
     options:                       # Additional options to pass to `docker run`
       env: KAMAL_PROXY_IDLE_TIMEOUT=120s
       label:
