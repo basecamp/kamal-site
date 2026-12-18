@@ -203,6 +203,17 @@ By default, `Cache-Control`, `Last-Modified`, and `User-Agent` request headers a
 
 These options are used when booting the proxy container.
 
+The proxy times out slow and idle client connections. Each timeout can be
+changed with an environment variable, set with `env` in `options`:
+
+- `KAMAL_PROXY_READ_HEADER_TIMEOUT` — time to receive the request headers (default 10s)
+- `KAMAL_PROXY_REQUEST_BODY_TIMEOUT` — time to wait for more of the request body (default 60s)
+- `KAMAL_PROXY_IDLE_TIMEOUT` — time to keep an idle keep-alive connection open (default 60s)
+
+Behind a load balancer that keeps idle connections to the proxy open for
+longer, such as AWS ALB, set the idle timeout above the load balancer's.
+A value of `0` disables a timeout.
+
 
 ```yaml
   run:
@@ -220,6 +231,7 @@ These options are used when booting the proxy container.
                                    # (defaults to `basecamp/kamal-proxy`)
     version: v0.8.0                # Version tag of the kamal-proxy image to use
     options:                       # Additional options to pass to `docker run`
+      env: KAMAL_PROXY_IDLE_TIMEOUT=120s
       label:
         - custom.label=kamal-proxy
       memory: 512m

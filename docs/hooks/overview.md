@@ -34,6 +34,8 @@ The available hooks are:
 - [post-deploy](../post-deploy)
 - [pre-app-boot](../pre-app-boot)
 - [post-app-boot](../post-app-boot)
+- [pre-app-remove](../pre-app-remove)
+- [post-app-remove](../post-app-remove)
 - [pre-proxy-reboot](../pre-proxy-reboot)
 - [post-proxy-reboot](../post-proxy-reboot)
 
