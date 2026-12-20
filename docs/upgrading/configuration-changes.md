@@ -54,7 +54,7 @@ builder:
 
 The Docker driver has limited capabilities — it doesn't support build caching or multiarch images.
 
-## [Traefik &rarr; Proxy](#traefik-to-proxy)
+## [Traefik &rarr; Proxy](#traefik--proxy)
 
 The `traefik` configuration is no longer valid. Instead, you can configure kamal-proxy under [proxy](../../configuration/proxy).
 
